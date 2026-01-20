@@ -1,0 +1,5 @@
+{
+  "name": "Smart Task Flow",
+  "description": "A high-performance Todo management application integrated with Supabase for real-time data and Gemini AI for intelligent task breakdown and productivity insights.",
+  "requestFramePermissions": []
+}
